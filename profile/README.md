@@ -31,6 +31,6 @@ Recién arrancamos. Tenemos marca, una landing y una demo con datos ficticios, y
 
 ## Contacto
 
-> ⚠️ **PENDIENTE:** completar con el mail o el sitio de Sabe antes de publicar.
+- **Mail**: sabe.os.inc@gmail.com
 
 `[CONTACTO_PENDIENTE]`
