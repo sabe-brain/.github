@@ -32,5 +32,3 @@ Recién arrancamos. Tenemos marca, una landing y una demo con datos ficticios, y
 ## Contacto
 
 - **Mail**: sabe.os.inc@gmail.com
-
-`[CONTACTO_PENDIENTE]`
